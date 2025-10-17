@@ -1,0 +1,31 @@
+body {
+    display: flex;
+    justify-content: space-between; /* Se asigură că sunt plasate pe părțile opuse ale paginii */
+    align-items: flex-start;
+    padding: 20px;
+}
+
+table {
+    width: 70%; /* Ajustează lățimea tabelului, astfel încât să lase spațiu pentru butoane */
+    margin-right: 20px; /* Adaugă un spațiu între tabel și butoane */
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column; /* Plasează butoanele unul sub altul */
+    align-items: flex-start; /* Aliniază butoanele la stânga */
+}
+
+.query-btn {
+    margin-bottom: 10px; /* Adaugă spațiu între butoane */
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.query-btn:hover {
+    background-color: #45a049;
+}
